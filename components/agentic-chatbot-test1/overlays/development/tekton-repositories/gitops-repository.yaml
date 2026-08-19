@@ -1,0 +1,6 @@
+apiVersion: "pipelinesascode.tekton.dev/v1alpha1"
+kind: Repository
+metadata:
+  name: agentic-chatbot-test1-gitops-repository
+spec:
+  url: https://github.com/rhdh-JslYoon-org/agentic-chatbot-test1-gitops
