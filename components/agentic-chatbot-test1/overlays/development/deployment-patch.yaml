@@ -12,5 +12,5 @@ spec:
   template:
     spec:
       containers:
-        - image: quay.io/redhat-ai-dev/ai-template-bootstrap-app:latest # use pre-built to bootstrap
+        - image: quay.io/rh-ee-lyoon-dh/agentic-chatbot-test1:d5db9a5fd31bc4c1f0f200683e0d91fb293fe554@sha256:a7e4e322ac2139ef9a4e4251aab4a16ff159fd08d81e59844a1c7ea5da21811d # use pre-built to bootstrap
           name: app-inference
